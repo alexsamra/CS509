@@ -1,0 +1,14 @@
+{
+  "name": "java-dev",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "extensions": [
+    "editorconfig.editorconfig",
+    "redhat.java",
+    "vscjava.vscode-java-pack",
+    "vmware.vscode-spring-boot",
+    "vmware.vscode-boot-dev-pack",
+  ],
+  "settings": {
+    "editor.formatOnSave": true
+  }
+}
